@@ -1,5 +1,4 @@
-
-#Overview
+Overview
 
 This project is a quiz bot powered by the Mistral 7B language model, currently running locally using Llama-cpp-python. The goal is to host this bot for users to have access to a free, easy to use study bot.
 
