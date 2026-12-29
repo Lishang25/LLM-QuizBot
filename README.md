@@ -9,7 +9,7 @@ License
 This project’s code is licensed under the MIT License. See the LICENSE file for details.
 
 The Mistral 7B model files used in this project are licensed under the Apache 2.0 License.
-See the LICENSE-model file for details and attribution.
+See the LICENSE-model file for details and attribution
 
 Model Attribution
 
