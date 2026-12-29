@@ -2,7 +2,6 @@
 from modal import App, Image, asgi_app, Secret
 import os
 
-
 backend_path = os.path.dirname(__file__)
 #define environment
 image = (Image.from_registry(f"nvidia/cuda:12.2.0-devel-ubuntu22.04",add_python='3.12')
@@ -14,7 +13,6 @@ image = (Image.from_registry(f"nvidia/cuda:12.2.0-devel-ubuntu22.04",add_python=
         .add_local_dir(local_path=backend_path, remote_path="/root/backend")
     )
 app = App('quiz-generator-backend')
-
 
 #model loading
 class QuizModel:
@@ -37,7 +35,6 @@ class QuizModel:
         raw_output = generate_quiz(self.llm, topic, RAG=RAG, text=text_content)
         processed = extract_json(raw_output)
         return processed
-
 #deploy the web server
 @app.function(image=image, gpu='T4', secrets=[Secret.from_name("quiz-app-secret")], timeout=300)
 @asgi_app()
