@@ -1,6 +1,6 @@
 
 from modal import App, Image, asgi_app, Secret
-import o
+import oss
 backend_path = os.path.dirname(__file__)
 #define environment
 image = (Image.from_registry(f"nvidia/cuda:12.2.0-devel-ubuntu22.04",add_python='3.12')
